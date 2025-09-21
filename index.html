@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <script>
+        // 1. Function that takes two numbers and returns their sum
+        function addNumber(a, b) {
+            return a + b;
+        }
+        let sumResult = addNumber(25, 125);
+        console.log("Add:", sumResult);
+
+        // 2. Function that takes a name and returns "Hello, [name]!"
+        function greet(name){
+            return `Hello, ${name}!`;
+        }
+        let greetResult = greet("Alisha");
+        console.log(greetResult);
+
+        // 3. Function that calculates the square of a number
+        function square(num){
+            return num * num;
+        }
+        let squareResult = square(5);
+        console.log("Square:", squareResult);
+
+        // 4. Function that checks if a number is even or odd
+        function checkEvenOdd(num){
+            if (num % 2 === 0){
+                return "Even";
+            } else {
+                return "Odd";
+            }
+        }
+        let evenOddResult = checkEvenOdd(224);
+        console.log("Even/Odd:", evenOddResult);
+
+        // 5. Function that takes a number and returns the factorial
+        function factorial(num){
+            if (num < 0){
+                return "Factorial not defined for negative numbers";
+            }
+            let result = 1;
+            for (let i = 1; i <= num; i++){
+                result *= i;
+            }
+            return result;
+        }
+        let factorialResult = factorial(6);
+        console.log("Factorial:", factorialResult);
+    </script>
+</body>
+</html>
